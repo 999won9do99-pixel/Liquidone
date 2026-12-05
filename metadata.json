@@ -1,0 +1,6 @@
+{
+  "name": "LiquidOne",
+  "description": "Лаунчер рабочего стола Android в стиле Liquid Glass с анимациями открытий One UI 9 и глубокой кастомизацией иконок.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

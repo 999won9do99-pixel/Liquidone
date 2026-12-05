@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">LiquidOne</string>
+    <string name="search_apps_hint">Поиск приложений…</string>
+    <string name="all_apps">Все приложения</string>
+    <string name="favorites">Избранное</string>
+    <string name="hidden_apps">Скрытые</string>
+    <string name="launcher_settings">Настройки рабочего стола</string>
+    <string name="set_default_home">Сделать рабочим столом</string>
+    <string name="default_home_active">Выбран как рабочий стол по умолчанию</string>
+    <string name="default_home_inactive">Нажмите, чтобы поставить вместо стандартного лаунчера</string>
+    <string name="wallpapers">Обои</string>
+    <string name="icon_studio">Иконки</string>
+    <string name="liquid_glass_studio">Стекло и анимации</string>
+    <string name="grid_and_layout">Сетка и док</string>
+    <string name="done">Готово</string>
+    <string name="reset">Сбросить</string>
+    <string name="customize_icon">Кастомизировать иконку</string>
+    <string name="app_info">О приложении</string>
+    <string name="pin_to_dock">Закрепить в доке</string>
+    <string name="unpin_from_dock">Убрать из дока</string>
+    <string name="add_to_home">На рабочий стол</string>
+    <string name="remove_from_home">Убрать с экрана</string>
+    <string name="hide_app">Скрыть приложение</string>
+    <string name="unhide_app">Показать приложение</string>
+    <string name="uninstall_app">Удалить</string>
+    <string name="create_folder">Создать папку</string>
+    <string name="apps_drawer_desc">Открыть меню приложений</string>
+    <string name="settings_desc">Открыть настройки лаунчера</string>
+</resources>
